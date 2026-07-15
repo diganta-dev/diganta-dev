@@ -4,7 +4,7 @@
 
 ### 🚀 Full Stack Developer | Laravel Developer | React Native Developer
 
-<img src="./banner.png" alt="Diganta Banner" width="100%" />
+<img src="https://ibb.co.com/p6s40N9H" alt="Diganta Banner" width="100%" />
 
 </div>
 
