@@ -4,7 +4,7 @@
 
 ### 🚀 Full Stack Developer | Laravel Developer | React Native Developer
 
-![DIGANTA](https://i.ibb.co.com/BKcHt27D/DIGANTA.png)
+
 
 </div>
 
